@@ -13,6 +13,9 @@
 <details>
 <summary> 🦁 주간 스프린트 회의</summary>
 
+- [2023년 03월 09일 목요일](https://github.com/likelion-project-octo/likelion-saja/wiki/Sprint1)
+- [2023년 03월 16일 목요일](https://github.com/likelion-project-octo/likelion-saja/wiki/Sprint2)
+- [2023년 03월 22일 수요일](https://github.com/likelion-project-octo/likelion-saja/wiki/Sprint3)
 </details>
 
 <details>
