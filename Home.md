@@ -30,6 +30,6 @@
 
 ## 주간 스프린트 회의
 
-|KickOff|Sprint1|Sprint2|Sprint3|
-|---|---|---|---|
-|[2월 28일]|[3월 9일 ~ 15일](https://github.com/likelion-project-octo/likelion-saja/wiki/Sprint1)|[3월 16일 ~ 22일](https://github.com/likelion-project-octo/likelion-saja/wiki/Sprint2)|[3월 23일 ~ 29일](https://github.com/likelion-project-octo/likelion-saja/wiki/Sprint3)|
+Sprint1|Sprint2|Sprint3|
+|---|---|---|
+|[3월 9일 ~ 15일](https://github.com/likelion-project-octo/likelion-saja/wiki/Sprint1)|[3월 16일 ~ 22일](https://github.com/likelion-project-octo/likelion-saja/wiki/Sprint2)|[3월 23일 ~ 29일](https://github.com/likelion-project-octo/likelion-saja/wiki/Sprint3)|
