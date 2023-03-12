@@ -26,8 +26,8 @@
 <details>
 <summary> 🦁 멘토링</summary>
 
-- [2023년 3월 10일 금요일]
-- [2023년 3월 15일 수요일]
-- [2023년 3월 17일 금요일]
-- [2023년 3월 23일 목요일]
+- [2023년 3월 10일 금요일](https://github.com/likelion-project-octo/likelion-saja/wiki/%EC%B2%AB%EB%B2%88%EC%A7%B8-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [2023년 3월 15일 수요일](https://github.com/likelion-project-octo/likelion-saja/wiki/%EB%91%90%EB%B2%88%EC%A7%B8-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [2023년 3월 17일 금요일](https://github.com/likelion-project-octo/likelion-saja/wiki/%EC%84%B8%EB%B2%88%EC%A7%B8-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [2023년 3월 23일 목요일](https://github.com/likelion-project-octo/likelion-saja/wiki/%EB%A7%88%EC%A7%80%EB%A7%89-%EB%A9%98%ED%86%A0%EB%A7%81)
 </details>
