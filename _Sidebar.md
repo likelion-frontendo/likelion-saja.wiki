@@ -24,7 +24,7 @@
 <details>
 <summary> 🦁 회의록 </summary>
 
-- [2023년 03월 09일 목요일]()
+- [2023년 03월 09일 목요일](https://github.com/likelion-frontendo/likelion-saja/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D1)
 - [2023년 03월 10일 금요일]()
 - [2023년 03월 13일 월요일]()
 - [2023년 03월 14일 화요일]()
