@@ -9,6 +9,7 @@
 - [2023년 03월 10일 금요일](https://github.com/likelion-project-octo/likelion-saja/wiki/%5B2023%EB%85%84-3%EC%9B%94-10%EC%9D%BC-%EA%B8%88%EC%9A%94%EC%9D%BC%5D)
 - [2023년 03월 13일 월요일](https://github.com/likelion-project-octo/likelion-saja/wiki/%5B2023%EB%85%84-3%EC%9B%94-13%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC%5D)
 - [2023년 03월 14일 화요일](https://github.com/likelion-frontendo/likelion-saja/wiki/%5B2023%EB%85%84-3%EC%9B%94-14%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC%5D)
+- [2023년 03월 15일 수요일](https://github.com/likelion-frontendo/likelion-saja/wiki/%5B2023%EB%85%84-3%EC%9B%94-15%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC%5D)
 </details>
 
 <details>
@@ -21,11 +22,13 @@
 </details>
 
 <details>
-<summary> 🦁 주간 스프린트 회고</summary>
+<summary> 🦁 회의록 </summary>
 
-- [회고1](https://github.com/likelion-frontendo/likelion-saja/wiki/%EC%A3%BC%EA%B0%84-Sprint1-%ED%9A%8C%EA%B3%A0)
-- [회고2](https://github.com/likelion-frontendo/likelion-saja/wiki/%EC%A3%BC%EA%B0%84-Sprint2-%ED%9A%8C%EA%B3%A0)
-- [회고3](https://github.com/likelion-frontendo/likelion-saja/wiki/%EC%A3%BC%EA%B0%84-Sprint3-%ED%9A%8C%EA%B3%A0)
+- [2023년 03월 09일 목요일]()
+- [2023년 03월 10일 금요일]()
+- [2023년 03월 13일 월요일]()
+- [2023년 03월 14일 화요일]()
+- [2023년 03월 15일 수요일]()
 
 </details>
 
