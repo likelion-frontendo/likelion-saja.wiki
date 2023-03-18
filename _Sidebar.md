@@ -50,4 +50,4 @@
 # 🌈 Ground Rule
 - 🦁Branch Strategy
 - 🦁Coding Convention
-- 🦁Commit Convention
+- [🦁Commit Convention](https://github.com/likelion-frontendo/likelion-saja/wiki/Commit-convention)
