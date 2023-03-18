@@ -48,12 +48,6 @@
 </details>
 
 # 🌈 Ground Rule
-<details>
-<summary> 🦁Branch Strategy </summary>
-</details>
-<details>
-<summary> 🦁Coding Convention </summary>
-</details>
-<details>
-<summary> 🦁Commit Convention </summary>
-</details>
+- 🦁Branch Strategy
+- 🦁Coding Convention
+- 🦁Commit Convention
