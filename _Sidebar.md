@@ -48,3 +48,7 @@
 </details>
 
 # 🌈 Ground Rule
+
+- [Branch Strategy]
+- [Coding Convention]
+- [Commit Convention]
