@@ -2,6 +2,7 @@
 
 ## [Product Backlog](https://github.com/orgs/likelion-project-octo/projects/1)
 
+# 📝 Process
 <details>
 <summary> 🦁 데일리 스크럼 </summary>
 
@@ -45,3 +46,5 @@
 - [2023년 3월 17일 금요일](https://github.com/likelion-project-octo/likelion-saja/wiki/%EC%84%B8%EB%B2%88%EC%A7%B8-%EB%A9%98%ED%86%A0%EB%A7%81)
 - [2023년 3월 23일 목요일](https://github.com/likelion-project-octo/likelion-saja/wiki/%EB%A7%88%EC%A7%80%EB%A7%89-%EB%A9%98%ED%86%A0%EB%A7%81)
 </details>
+
+# 🌈 Ground Rule
