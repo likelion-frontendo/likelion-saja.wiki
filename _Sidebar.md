@@ -15,6 +15,7 @@
 - [2023년 03월 17일 금요일](https://github.com/likelion-frontendo/likelion-saja/wiki/%5B2023%EB%85%84-3%EC%9B%94-17%EC%9D%BC-%EA%B8%88%EC%9A%94%EC%9D%BC%5D)
 - [2023년 03월 20일 월요일](https://github.com/likelion-frontendo/likelion-saja/wiki/%5B2023%EB%85%84-3%EC%9B%94-20%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC%5D)
 - [2023년 03월 21일 화요일](https://github.com/likelion-frontendo/likelion-saja/wiki/%5B2023%EB%85%84-3%EC%9B%94-21%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC%5D)
+- [2023년 03월 22일 수요일](https://github.com/likelion-frontendo/likelion-saja/wiki/%5B2023%EB%85%84-3%EC%9B%94-22%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC%5D)
 
 </details>
 
