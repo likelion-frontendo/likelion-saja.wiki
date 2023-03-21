@@ -42,9 +42,9 @@
 <details>
 <summary>🦁 회고록</summary>
 
-- [Sprint1]
-- [Sprint2]
-- [Sprint3]
+- [Sprint1](https://github.com/likelion-frontendo/likelion-saja/wiki/%ED%9A%8C%EA%B3%A01)
+- [Sprint2](https://github.com/likelion-frontendo/likelion-saja/wiki/%ED%9A%8C%EA%B3%A02)
+- [Sprint3](https://github.com/likelion-frontendo/likelion-saja/wiki/%ED%9A%8C%EA%B3%A03)
 
 </details>
 
