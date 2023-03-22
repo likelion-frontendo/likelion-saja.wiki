@@ -1,6 +1,6 @@
 # [Home](https://github.com/likelion-project-octo/likelion-saja)
 
-## [Product Backlog](https://github.com/orgs/likelion-project-octo/projects/1)
+## [Product Backlog](https://github.com/likelion-frontendo/likelion-saja/projects?query=is%3Aopen)
 
 # 📝 Process
 <details>
