@@ -72,5 +72,5 @@
 
 # 🌈 Ground Rule
 - 🦁Branch Strategy
-- 🦁Coding Convention
+- [🦁Coding Convention](https://github.com/likelion-frontendo/likelion-saja/wiki/Coding-Convention)
 - [🦁Commit Convention](https://github.com/likelion-frontendo/likelion-saja/wiki/Commit-convention)
